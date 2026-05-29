@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: tlint-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: tlint_db
+      POSTGRES_USER: tlint_user
+      POSTGRES_PASSWORD: tlint_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - tlint_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  tlint_postgres_data:
