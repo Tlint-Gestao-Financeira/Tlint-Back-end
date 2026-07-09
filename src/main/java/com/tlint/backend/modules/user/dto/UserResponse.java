@@ -1,4 +1,4 @@
-package com.tlint.backend.user.dto;
+package com.tlint.backend.modules.user.dto;
 
 public record UserResponse (
     Long id,

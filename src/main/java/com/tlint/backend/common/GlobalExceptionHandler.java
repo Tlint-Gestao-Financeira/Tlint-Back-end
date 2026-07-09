@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 import com.tlint.backend.auth.exception.InvalidCredentialsException;
-import com.tlint.backend.user.exception.EmailAlreadyInUseException;
+import com.tlint.backend.modules.user.exception.EmailAlreadyInUseException;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {

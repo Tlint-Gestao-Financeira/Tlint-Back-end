@@ -1,6 +1,6 @@
 package com.tlint.backend.auth.dto;
 
-import com.tlint.backend.user.dto.UserResponse;
+import com.tlint.backend.modules.user.dto.UserResponse;
 
 public record AuthResponse(
 

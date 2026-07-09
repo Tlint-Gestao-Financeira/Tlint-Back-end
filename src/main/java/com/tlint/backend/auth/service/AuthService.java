@@ -6,10 +6,10 @@ import org.springframework.stereotype.Service;
 import com.tlint.backend.auth.dto.AuthResponse;
 import com.tlint.backend.auth.dto.LoginRequest;
 import com.tlint.backend.auth.exception.InvalidCredentialsException;
+import com.tlint.backend.modules.user.dto.UserResponse;
+import com.tlint.backend.modules.user.entity.User;
+import com.tlint.backend.modules.user.repository.UserRepository;
 import com.tlint.backend.security.JwtService;
-import com.tlint.backend.user.dto.UserResponse;
-import com.tlint.backend.user.entity.User;
-import com.tlint.backend.user.repository.UserRepository;
 
 @Service
 public class AuthService {

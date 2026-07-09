@@ -7,8 +7,8 @@ import org.springframework.stereotype.Service;
 
 import com.auth0.jwt.JWT;
 import com.auth0.jwt.algorithms.Algorithm;
-
-import com.tlint.backend.user.entity.User;
+import com.auth0.jwt.interfaces.DecodedJWT;
+import com.tlint.backend.modules.user.entity.User;
 
 @Service
 public class JwtService {
@@ -34,5 +34,12 @@ public class JwtService {
                 .withIssuedAt(now)
                 .withExpiresAt(expiresAt)
                 .sign(Algorithm.HMAC256(secret));
+    }
+
+    public Long validateAndGetUserId(String token) {
+        DecodedJWT decodedJWT = JWT.require(Algorithm.HMAC256(secret))
+                .build()
+                .verify(token);
+        return Long.valueOf(decodedJWT.getSubject());
     }
 }

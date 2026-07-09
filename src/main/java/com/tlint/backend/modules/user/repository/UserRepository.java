@@ -1,10 +1,10 @@
-package com.tlint.backend.user.repository;
+package com.tlint.backend.modules.user.repository;
 
 import java.util.Optional;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.tlint.backend.user.entity.User;
+import com.tlint.backend.modules.user.entity.User;
 
 public interface UserRepository extends JpaRepository<User, Long> {
     

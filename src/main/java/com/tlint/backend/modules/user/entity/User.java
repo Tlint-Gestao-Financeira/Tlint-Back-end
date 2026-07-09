@@ -1,4 +1,4 @@
-package com.tlint.backend.user.entity;
+package com.tlint.backend.modules.user.entity;
 
 import java.time.LocalDateTime;
 import jakarta.persistence.*;
@@ -28,9 +28,7 @@ public class User {
 
     private LocalDateTime deletedAt;
 
-    protected User() {
-
-    }
+    protected User() {}
 
     public User(String name, String email, String password) {
         this.name = name;

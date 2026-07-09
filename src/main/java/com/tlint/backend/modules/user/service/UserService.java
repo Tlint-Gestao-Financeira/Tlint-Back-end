@@ -1,13 +1,13 @@
-package com.tlint.backend.user.service;
+package com.tlint.backend.modules.user.service;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
-import com.tlint.backend.user.dto.CreateUserRequest;
-import com.tlint.backend.user.dto.UserResponse;
-import com.tlint.backend.user.entity.User;
-import com.tlint.backend.user.exception.EmailAlreadyInUseException;
-import com.tlint.backend.user.repository.UserRepository;
+import com.tlint.backend.modules.user.dto.CreateUserRequest;
+import com.tlint.backend.modules.user.dto.UserResponse;
+import com.tlint.backend.modules.user.entity.User;
+import com.tlint.backend.modules.user.exception.EmailAlreadyInUseException;
+import com.tlint.backend.modules.user.repository.UserRepository;
 
 @Service
 public class UserService {
@@ -41,11 +41,11 @@ public class UserService {
         );
     }
     
-    public UserResponse getCurrentUser() {
+    public UserResponse getCurrentUser(User user) {
         return new UserResponse(
-            1L,
-            "Matheus",
-            "matheus@email.com"
+            user.getId(),
+            user.getName(),
+            user.getEmail()
         );
     }
 

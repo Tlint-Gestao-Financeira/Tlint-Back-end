@@ -1,4 +1,4 @@
-package com.tlint.backend.user.exception;
+package com.tlint.backend.modules.user.exception;
 
 public class EmailAlreadyInUseException extends RuntimeException {
     
